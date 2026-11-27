@@ -1,0 +1,9 @@
+CashFlow/
+├── README.md
+└── screenshots/
+    ├── home.png
+    ├── transaction.png
+    ├── history.png
+    ├── analytics.png
+    ├── date-range.png
+    └── sync.png
