@@ -2,269 +2,246 @@
 
 ### Know where your money comes from. Know where it goes. Know what's left.
 
-**CashFlow v2.0.0** is a simple personal/business money-management app designed to help you keep track of your income, expenses, and financial activity without making everyday money tracking complicated.
+**A clearer view of your money. Every day.**
 
-Developed by **Aneesh Murali Nariyampully** under the **AMN Advanced Systems** brand.
+## Your money, all in one place.
 
----
+When you manage multiple businesses, personal expenses, and everyday activities, financial records can quickly pile up.
 
-## Why CashFlow?
+Finding one expense from last week or understanding where your money went shouldn't mean going through pages of a notebook.
 
-Managing money becomes easier when you can clearly see what is happening.
+CashFlow brings your financial activity together.
 
-CashFlow helps you:
+Record what comes in. Record what goes out. See your overall picture, explore individual categories, and find the details whenever you need them.
 
-- Record money coming in and going out
-- Organize your finances into categories that make sense to you
-- See how much money came in, went out, and is left
-- Review your financial activity for the period that matters to you
-- Quickly find specific transactions
-- Understand where your money is going
-- Look back at your financial activity without having to remember everything
-
-The goal is simple:
-
-**Give you a clearer picture of your money with less effort.**
+**Less searching. More clarity.**
 
 ---
 
-## Your Money, Your Categories
+## A look inside CashFlow
 
-Everyone organizes money differently.
+See how CashFlow brings your financial activity together.
 
-You can create categories that match the way you actually manage your finances, whether that means:
+<p align="center">
+  <img src="screenshots/home.png" width="300" alt="CashFlow Home screen" />
+  <br />
+  <em>Your financial picture at a glance.</em>
+</p>
 
-- Personal
-- Business
-- Travel
-- Family
-- Investments
-- Or anything else that works for you
+<p align="center">
+  <img src="screenshots/transaction.png" width="300" alt="CashFlow transaction entry screen" />
+  <br />
+  <em>Record money in or money out with just a few steps.</em>
+</p>
 
-Each category gives you a focused view of the money associated with it, making it easier to understand different parts of your financial life separately.
+<p align="center">
+  <img src="screenshots/history.png" width="300" alt="CashFlow History screen" />
+  <br />
+  <em>Search, filter, and explore your financial history.</em>
+</p>
 
-You can also rename or remove categories whenever your needs change.
+<p align="center">
+  <img src="screenshots/analytics.png" width="300" alt="CashFlow Analytics screen" />
+  <br />
+  <em>See where your money goes and where it comes from.</em>
+</p>
 
----
+<p align="center">
+  <img src="screenshots/date-range.png" width="300" alt="CashFlow date range selection" />
+  <br />
+  <em>Choose a period and review the activity that matters.</em>
+</p>
 
-## Record Money in Seconds
-
-Adding a transaction is designed to be quick.
-
-For each entry, you can record:
-
-- **Money In** — money you receive
-- **Money Out** — money you spend
-- Amount
-- Category
-- Date
-- Optional details
-
-Details can be as simple as *Fuel*, *Salary*, *Groceries*, or anything else that helps you remember what the transaction was for.
-
-This makes it easier to keep your financial history useful without requiring lengthy data entry.
-
----
-
-## See the Bigger Picture
-
-CashFlow keeps the most important numbers easy to see:
-
-**Money In · Money Out · Left**
-
-Instead of looking at individual transactions one by one, you can quickly understand the overall position for the period you're reviewing.
-
-This helps answer everyday questions such as:
-
-- How much money came in?
-- How much did I spend?
-- How much is left?
-- Which part of my finances needs more attention?
+<p align="center">
+  <img src="screenshots/sync.png" width="300" alt="CashFlow AMN Sync screen" />
+  <br />
+  <em>Synchronize your information between supported devices.</em>
+</p>
 
 ---
 
-## Choose the Period That Matters
+## Organize it your way.
 
-You don't always want to look at your entire financial history.
+Everyone manages money differently.
 
-CashFlow lets you review different periods, including:
+Create your own categories for the things you want to track.
 
-- Today
-- This week
-- This month
-- Last month
-- Last 3 months
-- This year
-- A custom date range
+**Business**  
+Sales, Purchases, Operations
 
-This makes it easier to focus on the information you actually need at the moment.
+**Personal**  
+Salary, Food, Fuel
 
-For example, you can review this month's activity when managing your current finances or look back over several months to understand a longer-term pattern.
+**Family**  
+Household, Education
 
----
+These are just examples. Create categories for your businesses, personal activities, or anything else that matters to you.
 
-## Find What You're Looking For
+Your categories become your own way of organizing money.
 
-Your financial history shouldn't become difficult to navigate as it grows.
+## Recording made simple.
 
-History lets you search and organize transactions within the period you're reviewing.
+Every category has its own **Money In** and **Money Out** actions.
 
-You can:
+Open a category, choose an action, enter the amount, add details, and save.
 
-- Search transaction details
-- Search category names
-- Search by transaction amount
-- Filter by **Money In**
-- Filter by **Money Out**
-- Review a specific category
-- Sort by **Newest**
-- Sort by **Oldest**
-- Sort by **Highest amount**
-- Sort by **Lowest amount**
+The category is already selected. No extra steps.
 
-You can also select multiple transactions when you need to manage them together.
+New transactions automatically use today's date. Need to record something from an earlier day? Choose another date from the calendar.
 
-This means you can go from a large list of transactions to the exact information you're looking for much more easily.
+You can also reuse details suggested from previous entries in that category.
 
----
+## Your money at a glance.
 
-## Understand Your Money Flow
+Home brings your financial picture together.
 
-The Analytics section helps turn your recorded transactions into a clearer picture of your financial activity.
+See your:
 
-You can use your financial history to understand:
+**Money In** — What you received.
 
-- Money coming in
-- Money going out
-- Activity across the selected period
-- How activity is distributed across categories
-- Your largest outflow category
-- Your largest individual transaction
-- How spending compares with incoming money
-- Financial indicators such as spending and savings rates
+**Money Out** — What you spent.
 
-Instead of simply recording transactions, you can use your history to understand what it says about your finances.
+**Left** — What's remaining.
 
----
+Each category card shows the same figures for that category according to your selected date range.
 
-## Review Categories at a Glance
+Record a transaction and your figures update across the app. Tap the overall overview to open your complete history, or tap a category to see its transactions.
 
-Your categories provide a quick way to understand where your money is going.
+The numbers are only the beginning. The details are always close by.
 
-Each category can show its money-in and money-out activity while giving you quick access to record new money in or money out.
+## Choose a date. See what happened.
 
-You can also open a category's history directly when you want to review its transactions.
+How much did you spend last week? What came in during the previous month? What were your biggest expenses during a particular period?
 
-This is useful when you want to keep different areas of your financial life separate and easy to understand.
+Choose the dates and explore.
 
----
+CashFlow offers Today, This week, This month, Last month, Last 3 months, This year, and custom date ranges.
 
-## Keep Your Financial History Together
+Your overview, category cards, History, and Analytics follow the selected period.
 
-CashFlow is built around keeping your financial records available in one place, so you can return to them whenever you need to understand a previous payment, income entry, or spending decision.
+See the bigger picture or look into one category. Change the dates whenever you need a different view.
 
-Your financial history becomes more useful over time because you can look back, search it, and compare different periods instead of relying on memory.
+## Find what you're looking for.
 
----
+Your financial history is more than a list of entries.
 
-## AMN Sync
+Search by transaction details, category, or amount. Filter by Money In, Money Out, or category. Sort by newest, oldest, highest amount, or lowest amount.
 
-CashFlow includes **AMN Sync**, which helps synchronize your CashFlow information where supported.
+Browse all your records or focus on one category.
 
-Once synchronization is complete, CashFlow confirms that your data is up to date.
+You can also tap the Money In, Money Out, and Left summaries in History to quickly focus on the records you want to see.
 
-This allows you to back up, clone, or update your data across your own devices with a single click.
+Edit entries, delete individual transactions, or manage multiple entries together.
 
----
+No need to audit every page to find one particular transaction.
 
-## Designed to Stay Simple
+## Understand your spending.
 
-CashFlow is made for people who want useful financial information without turning money tracking into a complicated process.
+Your records can tell you much more than how much you earned or spent.
 
-The experience is centered around a few simple actions:
+CashFlow Analytics turns your financial activity into graphs, visual breakdowns, and useful insights.
 
-**Record → Review → Understand**
+**Money Flow**  
+See how your income and expenses change over time.
 
-Record what happened.
+**Where It Went**  
+Explore how your spending is divided across categories.
 
-Review your financial activity.
+**Where It Came From**  
+See which categories contribute to your income.
 
-Understand where your money is going.
+**Top Spending Habits**  
+Discover which spending details add up to the highest amounts.
 
----
+**Financial Health**  
+See your daily average spending and savings rate.
 
-# Version 2.0.0
+**Spending Insights**  
+Find your largest outflow category, largest individual transaction, and outflow compared with inflow.
 
-## First Public Release
+Choose a period and explore the information behind it. Everything comes from the transactions you've already recorded.
 
-**CashFlow 2.0.0** is the first public release of CashFlow.
+## Everything works together.
 
-Earlier development versions were used internally and were not released publicly as version 1.
+Record a transaction once.
 
-Version **2.0.0** represents the first official public release under the **AMN Advanced Systems** brand.
+Your category totals update. Your overall overview updates. Your History keeps the entry. Analytics uses the same information to show the bigger picture.
+
+Choose another date range and see your financial activity from a different perspective.
+
+From one expense to your complete financial picture, everything is connected.
+
+**Record it. Find it. Understand it.**
 
 ---
 
-## About the Developer
+## Four simple spaces.
 
-CashFlow is developed by **Aneesh Murali Nariyampully** under the **AMN Advanced Systems** brand.
+**Home** — Your overall overview, categories, and quick transaction recording.
 
-Aneesh is a self-taught, multidisciplinary engineer and independent creator working across software, embedded systems, electronics, IoT, machine learning, engineering and technology.
+**History** — Your financial records, ready to search and explore.
 
-**AMN Advanced Systems** is his personal technology brand focused on developing and releasing practical software, electronics, embedded systems, hardware and devices, engineering tools, and experimental technology projects.
+**Analytics** — Graphs, category breakdowns, spending habits, and insights.
 
-CashFlow represents the software and productivity side of that work, focused on making everyday financial tracking simple, clear, and useful.
+**Data** — Access to AMN Sync.
 
-### Other Projects
+CashFlow adapts to your screen, with bottom navigation on smaller layouts and a side navigation rail on wider layouts.
 
-**QFlow M1** is another software product developed under the AMN Advanced Systems brand. It is a quotation-management application designed to help businesses create professional quotations while building reusable product and quotation history over time.
+## Your information across devices.
 
-[Visit QFlow M1](https://qflow.amn.co.in?utm_source=chatgpt.com)
+With **AMN Sync**, synchronize CashFlow information between supported devices using QR-code pairing.
 
-### AMN Advanced Systems
-
-**Build useful things. Make them simple.**
-
-Explore more projects and engineering work through Aneesh's public development profiles and the AMN Advanced Systems community.
+Show a code on one device, scan it with another, and follow the synchronization progress.
 
 ---
 
-## Source Availability
+## A simple place to start.
 
-CashFlow is distributed as a **closed-source application**.
+Create your first category. Add your first transaction. Your financial picture begins there.
 
-The source code is not publicly available.
+Add more categories as your needs grow. Choose any period when you want to look back. Search when you need a specific detail.
 
-This repository or release is intended to provide information about the released product and its official distribution.
-
----
-
-## License
-
-CashFlow is proprietary software.
-
-Copyright © 2026 **Aneesh Murali Nariyampully**  
-All rights reserved.
-
-You may use CashFlow only according to the terms provided with the official application and its license.
-
-Unauthorized copying, redistribution, modification, or publication of the application's source code is not permitted.
+Your financial records stay organized and ready to explore.
 
 ---
 
-## About AMN Advanced Systems
+## Get CashFlow
 
-**AMN Advanced Systems** is the personal technology brand of **Aneesh Murali Nariyampully**.
+CashFlow uses license-key activation.
 
-CashFlow is developed and released under this brand.
+For a free trial, subscription plans, or a one-time purchase, contact:
+
+**support@amn.co.in**
+
+Already purchased CashFlow? You can request your license key again from the activation screen using your purchase email.
 
 ---
 
-## CashFlow
+## About the Creator
 
-**Simple money tracking. Clearer financial understanding.**
+**Aneesh Murali Nariyampully (AMN)** works across electronics, embedded systems, software and application development, Internet of Things (IoT), machine learning, audio systems, and related areas of technology.
 
-**v2.0.0 — First Public Release**
+**AMN Advanced System** is his personal technology brand, bringing together his work, ideas, and projects across hardware and software.
 
-Developed by **Aneesh Murali Nariyampully**  
-**AMN Advanced Systems**
+**CashFlow** is one of the applications developed under AMN Advanced System.
+
+### More from AMN Advanced System
+
+**[QFlow M1](https://qflow.amn.co.in?utm_source=chatgpt.com)** is a quotation-management application for businesses, designed to help create professional quotations and maintain reusable product and quotation history.
+
+---
+
+**CashFlow v2.0.0**  
+First Public Release
+
+Proprietary software. Source code is not publicly available.
+
+Copyright © 2026 Aneesh Murali Nariyampully. All rights reserved.
+
+---
+
+### CashFlow
+
+**Your financial records. A whole lot easier to understand.**
+
+AMN Advanced Systems
