@@ -187,11 +187,51 @@ From one expense to your complete financial picture, everything is connected.
 
 CashFlow adapts to your screen, with bottom navigation on smaller layouts and a side navigation rail on wider layouts.
 
-## Your information across devices.
+## Your financial records, together.
 
-With **AMN Sync**, synchronize CashFlow information between supported devices using QR-code pairing.
+With **AMN Sync**, two CashFlow devices can work together as one shared financial record.
 
-Show a code on one device, scan it with another, and follow the synchronization progress.
+Imagine you record expenses on your phone while your spouse or business partner records transactions on theirs. Each person can continue using their own device.
+
+When you're ready, connect both devices to the same Wi-Fi network and synchronize using QR-code pairing.
+
+CashFlow brings together the financial activity from both devices, including new entries, edits, and deletions. Once synchronization is complete, both devices have the combined, updated records.
+
+### More than a backup. It's synchronization.
+
+AMN Sync works in both directions.
+
+Changes made on either device are exchanged during synchronization. Transactions added, edited, or deleted on one device are reflected on the other when the devices synchronize again.
+
+Both devices continue working with the same combined financial records, keeping them updated as you use CashFlow.
+
+### An important note about categories
+
+AMN Sync preserves category identity across devices. Categories are not matched or merged simply because they have the same name.
+
+For example, if both devices independently create a category named **Personal**, CashFlow treats them as two different categories. During synchronization, both are retained and shared across the devices.
+
+This is intentional, so independently created categories and their associated records are not accidentally combined.
+
+**To keep the same categories across both devices:**
+
+Create each category on either one device and synchronize before creating or using that category on the other device.
+
+CashFlow will recognize the synchronized category as the same category on both devices, allowing both users to record transactions under it.
+
+In simple terms: **Create once. Synchronize. Use on both devices.**
+
+### Your data. Your devices. Your privacy.
+
+AMN Sync is designed to keep your financial information under your control.
+
+- **Direct device-to-device synchronization:** Data is transferred between devices over your local Wi-Fi network.
+- **No third-party cloud database:** Your transaction data isn't uploaded to an external cloud database for synchronization.
+- **Shared financial records:** Combine financial entries recorded on two devices.
+- **Device transfer:** Move your CashFlow records to another phone.
+- **A second copy:** Keep your financial information on another supported device.
+
+Synchronize whenever you need to bring both devices up to date.
 
 ---
 
