@@ -221,11 +221,11 @@ Already purchased CashFlow? You can request your license key again from the acti
 
 **Aneesh Murali Nariyampully (AMN)** works across electronics, embedded systems, software and application development, Internet of Things (IoT), machine learning, audio systems, and related areas of technology.
 
-**AMN Advanced System** is his personal technology brand, bringing together his work, ideas, and projects across hardware and software.
+**AMN Advanced Systems** is his personal technology brand, bringing together his work, ideas, and projects across hardware and software.
 
-**CashFlow** is one of the applications developed under AMN Advanced System.
+**CashFlow** is one of the applications developed under AMN Advanced Systems.
 
-### More from AMN Advanced System
+### More from AMN Advanced Systems
 
 **[QFlow M1](https://qflow.amn.co.in?utm_source=chatgpt.com)** is a quotation-management application for businesses, designed to help create professional quotations faster and maintain reusable product and quotation history.
 
