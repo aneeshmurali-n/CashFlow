@@ -23,7 +23,7 @@ Record what comes in. Record what goes out. See your overall picture, explore in
 See how CashFlow brings your financial activity together.
 
 <p align="center">
-  <img src="screenshots/home.webm" width="300" alt="CashFlow Home screen" />
+  <img src="screenshots/home.webp" width="300" alt="CashFlow Home screen" />
   <br />
   <em>Your financial picture at a glance.</em>
 </p>
